@@ -1,0 +1,1326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Expert physiotherapy and neuro rehabilitation for back pain, slip disc, sciatica, paralysis and spine disorders in Meerut. Book your appointment today.">
+    <meta name="keywords" content="physiotherapy Meerut, neuro rehab Meerut, spine rehab Meerut, back pain treatment Meerut, sciatica treatment Meerut">
+    <meta name="author" content="Neuro Spine Rehabilitate Centre">
+    <title>Neuro Spine Rehabilitate Centre Meerut | Spine &amp; Neuro Physiotherapy</title>
+    <style>
+        :root {
+            --primary-color: #2196F3;
+            --primary-dark: #1976D2;
+            --primary-light: #E3F2FD;
+            --accent-color: #00BCD4;
+            --text-dark: #212121;
+            --text-light: #757575;
+            --text-muted: #BDBDBD;
+            --bg-white: #FFFFFF;
+            --bg-light: #F5F5F5;
+            --bg-pale: #F9FAFB;
+            --success-color: #4CAF50;
+            --warning-color: #FF9800;
+            --danger-color: #F44336;
+            --border-color: #E0E0E0;
+            --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.08);
+            --shadow-md: 0 4px 8px rgba(0, 0, 0, 0.12);
+            --shadow-lg: 0 8px 16px rgba(0, 0, 0, 0.15);
+            --spacing-xs: 4px;
+            --spacing-sm: 8px;
+            --spacing-md: 16px;
+            --spacing-lg: 24px;
+            --spacing-xl: 32px;
+            --spacing-2xl: 48px;
+            --radius-sm: 4px;
+            --radius-md: 8px;
+            --radius-lg: 12px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: var(--text-dark);
+            background-color: var(--bg-white);
+            line-height: 1.6;
+        }
+
+        /* Navigation */
+        .navbar {
+            background-color: var(--bg-white);
+            box-shadow: var(--shadow-sm);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: var(--spacing-md) var(--spacing-lg);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--primary-color);
+        }
+
+        .logo-sub {
+            font-size: 11px;
+            color: var(--text-light);
+            margin-top: 2px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: var(--spacing-xl);
+            list-style: none;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-dark);
+            font-weight: 500;
+            font-size: 14px;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary-color);
+        }
+
+        .contact-btn {
+            background-color: var(--primary-color);
+            color: white;
+            padding: var(--spacing-sm) var(--spacing-lg);
+            border-radius: var(--radius-md);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 13px;
+            transition: background-color 0.3s ease;
+        }
+
+        .contact-btn:hover {
+            background-color: var(--primary-dark);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--primary-light) 0%, #E0F7FA 100%);
+            padding: var(--spacing-2xl) var(--spacing-lg);
+            text-align: center;
+        }
+
+        .hero-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--spacing-xl);
+            align-items: center;
+        }
+
+        .hero-text {
+            text-align: left;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            font-weight: 700;
+            color: var(--text-dark);
+            margin-bottom: var(--spacing-md);
+            line-height: 1.3;
+        }
+
+        .hero-subtext {
+            font-size: 16px;
+            color: var(--text-light);
+            margin-bottom: var(--spacing-lg);
+            line-height: 1.8;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: var(--spacing-md);
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: var(--spacing-md) var(--spacing-lg);
+            border: none;
+            border-radius: var(--radius-md);
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+            text-align: center;
+        }
+
+        .btn-primary {
+            background-color: var(--primary-color);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background-color: var(--primary-dark);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .btn-secondary {
+            background-color: var(--accent-color);
+            color: white;
+        }
+
+        .btn-secondary:hover {
+            background-color: #00ACC1;
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            color: var(--primary-color);
+            border: 2px solid var(--primary-color);
+        }
+
+        .btn-outline:hover {
+            background-color: var(--primary-light);
+        }
+
+        .hero-image {
+            text-align: center;
+        }
+
+        .hero-image img {
+            max-width: 100%;
+            height: auto;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-lg);
+        }
+
+        /* Section Styling */
+        .section {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: var(--spacing-2xl) var(--spacing-lg);
+        }
+
+        .section-title {
+            font-size: 32px;
+            font-weight: 700;
+            text-align: center;
+            margin-bottom: var(--spacing-md);
+            color: var(--text-dark);
+        }
+
+        .section-subtitle {
+            text-align: center;
+            color: var(--text-light);
+            margin-bottom: var(--spacing-xl);
+            font-size: 16px;
+        }
+
+        /* About Section */
+        .about {
+            background-color: var(--bg-pale);
+        }
+
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--spacing-xl);
+            align-items: center;
+        }
+
+        .about-text h2 {
+            font-size: 28px;
+            margin-bottom: var(--spacing-md);
+            color: var(--primary-color);
+        }
+
+        .about-text p {
+            margin-bottom: var(--spacing-md);
+            color: var(--text-light);
+            line-height: 1.8;
+        }
+
+        .about-image img {
+            width: 100%;
+            height: auto;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-lg);
+        }
+
+        /* Services Section */
+        .services {
+            background-color: var(--bg-white);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: var(--spacing-lg);
+        }
+
+        .service-card {
+            background-color: var(--bg-white);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-lg);
+            padding: var(--spacing-lg);
+            text-align: center;
+            transition: all 0.3s ease;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .service-card:hover {
+            box-shadow: var(--shadow-lg);
+            transform: translateY(-4px);
+        }
+
+        .service-icon {
+            font-size: 40px;
+            margin-bottom: var(--spacing-md);
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: var(--primary-light);
+            border-radius: var(--radius-md);
+            margin-left: auto;
+            margin-right: auto;
+            width: 60px;
+        }
+
+        .service-card h3 {
+            font-size: 18px;
+            margin-bottom: var(--spacing-sm);
+            color: var(--text-dark);
+        }
+
+        .service-card p {
+            color: var(--text-light);
+            font-size: 14px;
+            margin-bottom: var(--spacing-md);
+            line-height: 1.6;
+        }
+
+        .service-link {
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            transition: color 0.3s ease;
+        }
+
+        .service-link:hover {
+            color: var(--primary-dark);
+            text-decoration: underline;
+        }
+
+        /* Why Choose Us */
+        .why-choose {
+            background-color: var(--bg-pale);
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: var(--spacing-lg);
+        }
+
+        .feature-card {
+            background-color: var(--bg-white);
+            padding: var(--spacing-lg);
+            border-radius: var(--radius-lg);
+            border-left: 4px solid var(--accent-color);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .feature-card h3 {
+            font-size: 18px;
+            margin-bottom: var(--spacing-sm);
+            color: var(--text-dark);
+        }
+
+        .feature-card p {
+            color: var(--text-light);
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        /* Testimonials */
+        .testimonials {
+            background-color: var(--bg-white);
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: var(--spacing-lg);
+        }
+
+        .testimonial-card {
+            background-color: var(--bg-pale);
+            padding: var(--spacing-lg);
+            border-radius: var(--radius-lg);
+            border-top: 4px solid var(--primary-color);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .testimonial-stars {
+            color: var(--warning-color);
+            margin-bottom: var(--spacing-sm);
+            font-size: 16px;
+        }
+
+        .testimonial-text {
+            font-size: 14px;
+            color: var(--text-light);
+            margin-bottom: var(--spacing-md);
+            line-height: 1.6;
+            font-style: italic;
+        }
+
+        .testimonial-author {
+            font-weight: 600;
+            color: var(--text-dark);
+            font-size: 14px;
+        }
+
+        .testimonial-condition {
+            font-size: 12px;
+            color: var(--text-muted);
+        }
+
+        /* Gallery */
+        .gallery {
+            background-color: var(--bg-pale);
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: var(--spacing-lg);
+        }
+
+        .gallery-item {
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            transition: transform 0.3s ease;
+        }
+
+        .gallery-item:hover {
+            transform: scale(1.05);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        /* CTA Strip */
+        .cta-strip {
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--accent-color) 100%);
+            padding: var(--spacing-xl) var(--spacing-lg);
+            text-align: center;
+            color: white;
+        }
+
+        .cta-content {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .cta-text {
+            font-size: 24px;
+            font-weight: 600;
+            margin-bottom: var(--spacing-lg);
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: var(--spacing-md);
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn-white {
+            background-color: white;
+            color: var(--primary-color);
+            border: none;
+        }
+
+        .btn-white:hover {
+            background-color: var(--bg-light);
+        }
+
+        /* Location Section */
+        .location {
+            background-color: var(--bg-white);
+        }
+
+        .location-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--spacing-xl);
+            align-items: start;
+        }
+
+        .location-map {
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            height: 400px;
+        }
+
+        .location-map iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        .location-card {
+            background-color: var(--bg-pale);
+            padding: var(--spacing-xl);
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-md);
+        }
+
+        .location-card h3 {
+            font-size: 20px;
+            margin-bottom: var(--spacing-md);
+            color: var(--primary-color);
+        }
+
+        .location-item {
+            margin-bottom: var(--spacing-lg);
+        }
+
+        .location-label {
+            font-size: 12px;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            font-weight: 600;
+            margin-bottom: var(--spacing-sm);
+        }
+
+        .location-info {
+            font-size: 15px;
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        .timing {
+            background-color: white;
+            padding: var(--spacing-md);
+            border-radius: var(--radius-md);
+            margin-top: var(--spacing-sm);
+        }
+
+        .timing-day {
+            display: flex;
+            justify-content: space-between;
+            padding: var(--spacing-sm) 0;
+            border-bottom: 1px solid var(--border-color);
+            font-size: 14px;
+        }
+
+        .timing-day:last-child {
+            border-bottom: none;
+        }
+
+        /* Footer */
+        .footer {
+            background-color: var(--text-dark);
+            color: white;
+            padding: var(--spacing-xl) var(--spacing-lg);
+            margin-top: var(--spacing-2xl);
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: var(--spacing-xl);
+        }
+
+        .footer-section h4 {
+            margin-bottom: var(--spacing-md);
+            font-size: 16px;
+        }
+
+        .footer-section p {
+            font-size: 14px;
+            color: rgba(255, 255, 255, 0.8);
+            line-height: 1.8;
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: var(--spacing-sm);
+        }
+
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.8);
+            text-decoration: none;
+            font-size: 14px;
+            transition: color 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            color: white;
+        }
+
+        .footer-bottom {
+            max-width: 1200px;
+            margin: var(--spacing-xl) auto 0;
+            padding-top: var(--spacing-xl);
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            text-align: center;
+            font-size: 13px;
+            color: rgba(255, 255, 255, 0.7);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+
+            .hero h1 {
+                font-size: 28px;
+            }
+
+            .hero-content {
+                grid-template-columns: 1fr;
+                gap: var(--spacing-lg);
+            }
+
+            .hero-text {
+                text-align: center;
+            }
+
+            .hero-buttons {
+                justify-content: center;
+            }
+
+            .about-content,
+            .location-content {
+                grid-template-columns: 1fr;
+            }
+
+            .section {
+                padding: var(--spacing-xl) var(--spacing-md);
+            }
+
+            .section-title {
+                font-size: 24px;
+            }
+
+            .contact-btn {
+                display: none;
+            }
+
+            .cta-buttons {
+                flex-direction: column;
+            }
+
+            .btn {
+                width: 100%;
+            }
+        }
+
+        /* Page Navigation */
+        .page {
+            display: none;
+        }
+
+        .page.active {
+            display: block;
+        }
+
+        /* Contact Form */
+        .contact-form {
+            max-width: 600px;
+            margin: var(--spacing-xl) auto;
+            background-color: var(--bg-pale);
+            padding: var(--spacing-xl);
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-md);
+        }
+
+        .form-group {
+            margin-bottom: var(--spacing-lg);
+        }
+
+        .form-group label {
+            display: block;
+            font-weight: 600;
+            margin-bottom: var(--spacing-sm);
+            color: var(--text-dark);
+            font-size: 14px;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: var(--spacing-md);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-md);
+            font-family: inherit;
+            font-size: 14px;
+            transition: border-color 0.3s ease;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--primary-color);
+            box-shadow: 0 0 0 3px rgba(33, 150, 243, 0.1);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        /* Services Detail Page */
+        .service-detail {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: var(--spacing-xl);
+            margin-bottom: var(--spacing-xl);
+        }
+
+        .service-detail-card {
+            background-color: var(--bg-pale);
+            padding: var(--spacing-lg);
+            border-radius: var(--radius-lg);
+            border-left: 4px solid var(--primary-color);
+        }
+
+        .service-detail-card h3 {
+            font-size: 20px;
+            color: var(--primary-color);
+            margin-bottom: var(--spacing-md);
+        }
+
+        .service-detail-card p {
+            color: var(--text-light);
+            line-height: 1.8;
+            margin-bottom: var(--spacing-sm);
+        }
+
+        /* Team Page */
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: var(--spacing-xl);
+        }
+
+        .team-card {
+            background-color: var(--bg-pale);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            text-align: center;
+        }
+
+        .team-image {
+            width: 100%;
+            height: 250px;
+            background-color: var(--primary-light);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 60px;
+        }
+
+        .team-info {
+            padding: var(--spacing-lg);
+        }
+
+        .team-name {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--text-dark);
+            margin-bottom: var(--spacing-sm);
+        }
+
+        .team-title {
+            font-size: 14px;
+            color: var(--primary-color);
+            font-weight: 600;
+            margin-bottom: var(--spacing-md);
+        }
+
+        .team-bio {
+            font-size: 13px;
+            color: var(--text-light);
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div>
+                <div class="logo">🏥 Neuro Spine</div>
+                <div class="logo-sub">Rehabilitate Centre</div>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" onclick="showPage('home')">Home</a></li>
+                <li><a href="#services" onclick="showPage('services')">Services</a></li>
+                <li><a href="#about" onclick="showPage('about')">About</a></li>
+                <li><a href="#contact" onclick="showPage('contact')">Contact</a></li>
+            </ul>
+            <a href="tel:+919999999999" class="contact-btn">Call Now</a>
+        </div>
+    </nav>
+
+    <!-- Homepage -->
+    <div id="home" class="page active">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Expert Spine &amp; Neuro Rehabilitation in Meerut</h1>
+                    <p class="hero-subtext">Personalized physiotherapy and advanced rehab treatments for back pain, neck pain, spine injuries and neurological conditions.</p>
+                    <div class="hero-buttons">
+                        <button class="btn btn-primary" onclick="scrollTo('contact')">Book Appointment</button>
+                        <a href="tel:+919999999999" class="btn btn-secondary">Call Now</a>
+                        <a href="https://wa.me/919999999999" class="btn btn-outline" target="_blank">WhatsApp Chat</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="https://user-gen-media-assets.s3.amazonaws.com/seedream_images/a42c8f72-db5b-4089-bf5d-5f485acdb39e.png" alt="Physiotherapy treatment session with patient and therapist">
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="section about">
+            <h2 class="section-title">About Our Clinic</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>Specialized Care for Spine &amp; Neurological Disorders</h2>
+                    <p><strong>Neuro Spine Rehabilitate Centre</strong> provides specialized physiotherapy and neuro-rehabilitation for spine disorders, slip disc, sciatica, paralysis, muscle weakness, sports injuries and chronic pain.</p>
+                    <p>Our focus is <strong>personalized care</strong>, <strong>accurate assessment</strong> and <strong>evidence-based treatment</strong>. We combine advanced rehabilitation techniques with compassionate patient care to help you recover faster and improve your quality of life.</p>
+                    <p>With years of clinical experience and a team of dedicated professionals, we are committed to your recovery journey.</p>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1576091160550-112173f7f869?w=500&h=400&fit=crop" alt="Modern rehabilitation clinic with patient and physiotherapist">
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="section services">
+            <h2 class="section-title">Our Services</h2>
+            <p class="section-subtitle">Comprehensive treatment options tailored to your needs</p>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">🦴</div>
+                    <h3>Spine Physiotherapy</h3>
+                    <p>Expert treatment for all spine conditions including cervical, thoracic and lumbar spine disorders using modern techniques.</p>
+                    <a href="#services" class="service-link" onclick="showPage('services')">Learn More →</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">⚡</div>
+                    <h3>Slip Disc &amp; Sciatica Treatment</h3>
+                    <p>Specialized programs for slip disc recovery and sciatica pain relief through targeted rehabilitation exercises.</p>
+                    <a href="#services" class="service-link" onclick="showPage('services')">Learn More →</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🧠</div>
+                    <h3>Neuro Rehabilitation</h3>
+                    <p>Comprehensive neuro rehab for stroke recovery, brain injury and neurological conditions with personalized therapy plans.</p>
+                    <a href="#services" class="service-link" onclick="showPage('services')">Learn More →</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🏃</div>
+                    <h3>Paralysis Recovery</h3>
+                    <p>Intensive rehabilitation programs for partial and complete paralysis recovery using evidence-based techniques.</p>
+                    <a href="#services" class="service-link" onclick="showPage('services')">Learn More →</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">💪</div>
+                    <h3>Back &amp; Neck Pain Management</h3>
+                    <p>Effective pain management and functional improvement for chronic back and neck pain conditions.</p>
+                    <a href="#services" class="service-link" onclick="showPage('services')">Learn More →</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🔄</div>
+                    <h3>Post-Surgery Rehabilitation</h3>
+                    <p>Specialized post-operative care and rehabilitation to ensure faster recovery and optimal outcomes.</p>
+                    <a href="#services" class="service-link" onclick="showPage('services')">Learn More →</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">⚽</div>
+                    <h3>Sports Injury Physiotherapy</h3>
+                    <p>Complete treatment for sports injuries including prevention, management and return-to-sport programs.</p>
+                    <a href="#services" class="service-link" onclick="showPage('services')">Learn More →</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🏋️</div>
+                    <h3>Muscle Strengthening Programs</h3>
+                    <p>Customized strengthening programs to build muscle strength and improve functional capacity.</p>
+                    <a href="#services" class="service-link" onclick="showPage('services')">Learn More →</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us -->
+        <section class="section why-choose">
+            <h2 class="section-title">Why Choose Us</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <h3>👨‍⚕️ Experienced Physiotherapists</h3>
+                    <p>Highly qualified and certified physiotherapists with extensive clinical experience in spine and neuro rehabilitation.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>📋 Personalized Treatment Plans</h3>
+                    <p>Every patient receives a customized treatment plan tailored to their specific condition and recovery goals.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>🔬 Modern Equipment</h3>
+                    <p>State-of-the-art rehabilitation equipment and modern techniques for faster and more effective recovery.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>✅ Proven Track Record</h3>
+                    <p>Thousands of satisfied patients with documented recovery outcomes and success stories.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>😊 Patient-Focused Approach</h3>
+                    <p>We prioritize patient comfort, safety and satisfaction throughout the rehabilitation journey.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>💰 Affordable Packages</h3>
+                    <p>Flexible and affordable treatment packages to make quality healthcare accessible to everyone.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="section testimonials">
+            <h2 class="section-title">Patient Testimonials</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">&quot;I had severe back pain for years. After treatment at Neuro Spine Centre, I can now do my daily activities without pain. The team is very caring and professional.&quot;</p>
+                    <div class="testimonial-author">Rajesh Kumar</div>
+                    <div class="testimonial-condition">Back Pain Management</div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">&quot;After my slip disc diagnosis, I was worried about surgery. The physiotherapy here helped me recover completely. I recommend them to everyone.&quot;</p>
+                    <div class="testimonial-author">Priya Sharma</div>
+                    <div class="testimonial-condition">Slip Disc Treatment</div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">&quot;The treatment for my sciatica pain was excellent. Within weeks, I saw significant improvement. Highly professional and compassionate team.&quot;</p>
+                    <div class="testimonial-author">Vikram Singh</div>
+                    <div class="testimonial-condition">Sciatica Pain Relief</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery -->
+        <section class="section gallery">
+            <h2 class="section-title">Our Clinic</h2>
+            <p class="section-subtitle">State-of-the-art facility with modern rehabilitation equipment</p>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1631217174305-e1e6b6f50355?w=400&h=300&fit=crop" alt="Modern physiotherapy clinic reception area">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1576091160588-112173f7f869?w=400&h=300&fit=crop" alt="Rehabilitation equipment in clinic">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1609840917726-69f9c6ee2708?w=400&h=300&fit=crop" alt="Patient receiving physical therapy treatment">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1631217174305-e1e6b6f50355?w=400&h=300&fit=crop" alt="Professional therapist with patient rehabilitation">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1584622181563-430f63602d4b?w=400&h=300&fit=crop" alt="Modern clinic treatment room">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1576091160550-112173f7f869?w=400&h=300&fit=crop" alt="Clinic equipment and therapy tools">
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Strip -->
+        <section class="cta-strip">
+            <div class="cta-content">
+                <p class="cta-text">Start Your Recovery Journey Today</p>
+                <div class="cta-buttons">
+                    <button class="btn btn-white" onclick="scrollTo('contact')">Book Appointment</button>
+                    <a href="tel:+919999999999" class="btn btn-white">Call Now</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Location Section -->
+        <section class="section location">
+            <h2 class="section-title">Visit Us</h2>
+            <div class="location-content">
+                <div class="location-map">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3509.482223532693!2d77.65622!3d28.98500!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390c62cc0ef01a2f%3A0x3a3e3a3e3a3e3a3e!2sMeerut%20City!5e0!3m2!1sen!2sin!4v1234567890" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+                <div class="location-card">
+                    <h3>Clinic Information</h3>
+                    <div class="location-item">
+                        <div class="location-label">Address</div>
+                        <div class="location-info">Meerut City, Uttar Pradesh, India</div>
+                    </div>
+                    <div class="location-item">
+                        <div class="location-label">Phone</div>
+                        <div class="location-info"><a href="tel:+919999999999" style="color: var(--primary-color); text-decoration: none;">+91 9999 999 999</a></div>
+                    </div>
+                    <div class="location-item">
+                        <div class="location-label">Email</div>
+                        <div class="location-info"><a href="mailto:info@neurospinerehab.com" style="color: var(--primary-color); text-decoration: none;">info@neurospinerehab.com</a></div>
+                    </div>
+                    <div class="location-item">
+                        <div class="location-label">Clinic Hours</div>
+                        <div class="timing">
+                            <div class="timing-day">
+                                <span>Monday - Saturday</span>
+                                <span><strong>10 AM - 2 PM, 5 PM - 8 PM</strong></span>
+                            </div>
+                            <div class="timing-day">
+                                <span>Sunday</span>
+                                <span><strong>Closed</strong></span>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="https://www.google.com/maps?q=Meerut+City+Uttar+Pradesh" target="_blank" class="btn btn-primary" style="margin-top: var(--spacing-lg); width: 100%;">Open in Google Maps</a>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Services Detail Page -->
+    <div id="services" class="page">
+        <section class="section">
+            <h1 class="section-title">Our Comprehensive Services</h1>
+            <p class="section-subtitle">Detailed treatment options for various conditions</p>
+
+            <div class="service-detail">
+                <div class="service-detail-card">
+                    <h3>🦴 Spine Physiotherapy</h3>
+                    <p><strong>Description:</strong> Expert treatment for all spine conditions including cervical spine disorders, thoracic spine issues, and lumbar spine problems.</p>
+                    <p><strong>Benefits:</strong> Improved spinal mobility, reduced pain, better posture, restored functional capacity, and prevention of future injuries.</p>
+                    <p><strong>Who it's for:</strong> Patients with chronic back pain, poor posture, degenerative disc disease, and spinal stenosis.</p>
+                </div>
+
+                <div class="service-detail-card">
+                    <h3>⚡ Slip Disc &amp; Sciatica Treatment</h3>
+                    <p><strong>Description:</strong> Specialized programs for slip disc recovery and sciatica pain relief using targeted rehabilitation exercises and manual therapy.</p>
+                    <p><strong>Benefits:</strong> Reduced nerve compression, pain relief, improved mobility, prevention of surgery, and faster recovery.</p>
+                    <p><strong>Who it's for:</strong> Patients with herniated discs, sciatica pain, nerve root compression, and radiating leg pain.</p>
+                </div>
+
+                <div class="service-detail-card">
+                    <h3>🧠 Neuro Rehabilitation</h3>
+                    <p><strong>Description:</strong> Comprehensive neuro rehab for stroke recovery, brain injury, Parkinson's disease, and other neurological conditions.</p>
+                    <p><strong>Benefits:</strong> Improved motor function, balance, coordination, speech improvement, faster neurological recovery, and better quality of life.</p>
+                    <p><strong>Who it's for:</strong> Stroke survivors, brain injury patients, individuals with Parkinson's, multiple sclerosis, and other neurological disorders.</p>
+                </div>
+
+                <div class="service-detail-card">
+                    <h3>🏃 Paralysis Recovery</h3>
+                    <p><strong>Description:</strong> Intensive rehabilitation programs for partial and complete paralysis recovery using evidence-based techniques and modern equipment.</p>
+                    <p><strong>Benefits:</strong> Improved motor control, better functional independence, increased muscle strength, and hope for recovery.</p>
+                    <p><strong>Who it's for:</strong> Patients with spinal cord injury, stroke-related paralysis, and other causes of partial or complete paralysis.</p>
+                </div>
+
+                <div class="service-detail-card">
+                    <h3>💪 Back &amp; Neck Pain Management</h3>
+                    <p><strong>Description:</strong> Effective pain management programs combining physiotherapy, manual therapy, and modern rehabilitation techniques.</p>
+                    <p><strong>Benefits:</strong> Chronic pain relief, improved functionality, better sleep, reduced medication dependency, and improved quality of life.</p>
+                    <p><strong>Who it's for:</strong> Patients with chronic back pain, neck pain, cervical spondylosis, and chronic pain syndromes.</p>
+                </div>
+
+                <div class="service-detail-card">
+                    <h3>🔄 Post-Surgery Rehabilitation</h3>
+                    <p><strong>Description:</strong> Specialized post-operative care and rehabilitation following spine surgery, orthopedic surgery, or neurological procedures.</p>
+                    <p><strong>Benefits:</strong> Faster recovery, better surgical outcomes, reduced complications, restored mobility, and quicker return to normal activities.</p>
+                    <p><strong>Who it's for:</strong> Patients recovering from spine surgery, joint replacement, ACL reconstruction, and other orthopedic procedures.</p>
+                </div>
+
+                <div class="service-detail-card">
+                    <h3>⚽ Sports Injury Physiotherapy</h3>
+                    <p><strong>Description:</strong> Complete treatment for sports injuries including prevention, acute management, rehabilitation, and return-to-sport programs.</p>
+                    <p><strong>Benefits:</strong> Fast injury recovery, improved performance, prevention of re-injury, and safe return to sports activities.</p>
+                    <p><strong>Who it's for:</strong> Athletes of all levels with acute sports injuries, muscle strains, ligament sprains, and repetitive strain injuries.</p>
+                </div>
+
+                <div class="service-detail-card">
+                    <h3>🏋️ Muscle Strengthening Programs</h3>
+                    <p><strong>Description:</strong> Customized strengthening programs using resistance training, functional exercises, and modern equipment.</p>
+                    <p><strong>Benefits:</strong> Improved muscle strength, better functional capacity, enhanced stability, reduced pain, and better overall fitness.</p>
+                    <p><strong>Who it's for:</strong> Patients with muscle weakness, deconditioning, post-injury rehabilitation, and fitness improvement goals.</p>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: var(--spacing-2xl);">
+                <h3 style="color: var(--primary-color); margin-bottom: var(--spacing-lg);">Ready to Start Your Treatment?</h3>
+                <button class="btn btn-primary btn-lg" onclick="showPage('contact')">Book Appointment</button>
+            </div>
+        </section>
+    </div>
+
+    <!-- About/Team Page -->
+    <div id="about" class="page">
+        <section class="section">
+            <h1 class="section-title">About Our Team</h1>
+            <p class="section-subtitle">Meet our dedicated healthcare professionals</p>
+
+            <div style="background-color: var(--primary-light); padding: var(--spacing-xl); border-radius: var(--radius-lg); margin-bottom: var(--spacing-2xl); text-align: center;">
+                <h3 style="color: var(--text-dark); margin-bottom: var(--spacing-md);">Our Mission</h3>
+                <p style="color: var(--text-light); line-height: 1.8; max-width: 700px; margin: 0 auto;">
+                    At Neuro Spine Rehabilitate Centre, our mission is to provide world-class physiotherapy and neuro-rehabilitation services with a focus on patient-centered care, clinical excellence, and evidence-based treatment. We are committed to helping our patients regain their mobility, independence, and quality of life.
+                </p>
+            </div>
+
+            <h2 style="font-size: 28px; text-align: center; margin-bottom: var(--spacing-xl); color: var(--text-dark);">Meet Our Specialists</h2>
+
+            <div class="team-grid">
+                <div class="team-card">
+                    <div class="team-image">👨‍⚕️</div>
+                    <div class="team-info">
+                        <div class="team-name">Dr. Arjun Malik</div>
+                        <div class="team-title">Chief Physiotherapist</div>
+                        <div class="team-bio">
+                            BPT, MDPT (Orthopedics). Specialist in spine physiotherapy and sports rehabilitation with 12+ years of clinical experience. Trained in advanced manual therapy techniques.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="team-card">
+                    <div class="team-image">👩‍⚕️</div>
+                    <div class="team-info">
+                        <div class="team-name">Dr. Neha Gupta</div>
+                        <div class="team-title">Neuro Rehabilitation Specialist</div>
+                        <div class="team-bio">
+                            BPT, MPT (Neurology). Expert in stroke rehabilitation, paralysis recovery, and neurological disorders. Certified in neuro-physiotherapy with 10+ years experience.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="team-card">
+                    <div class="team-image">👨‍⚕️</div>
+                    <div class="team-info">
+                        <div class="team-name">Rajesh Kumar</div>
+                        <div class="team-title">Senior Physiotherapist</div>
+                        <div class="team-bio">
+                            BPT, Diploma in Sports Physiotherapy. Specialist in sports injuries, post-surgery rehabilitation, and functional training with 8+ years of experience.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div style="background-color: var(--bg-pale); padding: var(--spacing-xl); border-radius: var(--radius-lg); margin-top: var(--spacing-2xl);">
+                <h3 style="color: var(--primary-color); margin-bottom: var(--spacing-md);">Our Approach</h3>
+                <ul style="color: var(--text-light); line-height: 1.8; list-style-position: inside;">
+                    <li style="margin-bottom: var(--spacing-md);">🎯 <strong>Patient-Centered Care:</strong> Every treatment is tailored to individual needs and recovery goals.</li>
+                    <li style="margin-bottom: var(--spacing-md);">📊 <strong>Evidence-Based Treatment:</strong> We use the latest research and proven techniques for optimal outcomes.</li>
+                    <li style="margin-bottom: var(--spacing-md);">🤝 <strong>Holistic Rehabilitation:</strong> We address physical, mental, and functional aspects of recovery.</li>
+                    <li style="margin-bottom: var(--spacing-md);">💡 <strong>Continuous Learning:</strong> Our team regularly updates skills and stays current with latest advancements.</li>
+                    <li>🏆 <strong>Quality &amp; Safety:</strong> We maintain highest standards of clinical care and patient safety.</li>
+                </ul>
+            </div>
+
+            <div style="text-align: center; margin-top: var(--spacing-2xl);">
+                <h3 style="color: var(--primary-color); margin-bottom: var(--spacing-lg);">Ready to Meet Our Team?</h3>
+                <button class="btn btn-primary" onclick="showPage('contact')">Schedule a Consultation</button>
+            </div>
+        </section>
+    </div>
+
+    <!-- Contact Page -->
+    <div id="contact" class="page">
+        <section class="section">
+            <h1 class="section-title">Contact Us</h1>
+            <p class="section-subtitle">Get in touch with our team</p>
+
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: var(--spacing-xl); margin-bottom: var(--spacing-xl); max-width: 1000px; margin-left: auto; margin-right: auto;">
+                <!-- Contact Form -->
+                <form class="contact-form" onsubmit="submitForm(event)">
+                    <h3 style="color: var(--primary-color); margin-bottom: var(--spacing-lg);">Send us a Message</h3>
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                </form>
+
+                <!-- Contact Info -->
+                <div style="display: flex; flex-direction: column; gap: var(--spacing-lg);">
+                    <div class="location-card">
+                        <h3 style="color: var(--primary-color); margin-bottom: var(--spacing-md);">📍 Address</h3>
+                        <p style="color: var(--text-light); line-height: 1.8;">Meerut City, Uttar Pradesh, India</p>
+                    </div>
+
+                    <div class="location-card">
+                        <h3 style="color: var(--primary-color); margin-bottom: var(--spacing-md);">📞 Phone</h3>
+                        <p style="color: var(--text-light); margin-bottom: var(--spacing-sm);"><a href="tel:+919999999999" style="color: var(--primary-color); text-decoration: none;">+91 9999 999 999</a></p>
+                        <a href="tel:+919999999999" class="btn btn-secondary" style="width: 100%; margin-top: var(--spacing-sm);">Call Now</a>
+                    </div>
+
+                    <div class="location-card">
+                        <h3 style="color: var(--primary-color); margin-bottom: var(--spacing-md);">💬 WhatsApp</h3>
+                        <p style="color: var(--text-light); margin-bottom: var(--spacing-sm);">Chat with us on WhatsApp for quick inquiries</p>
+                        <a href="https://wa.me/919999999999" class="btn btn-secondary" style="width: 100%;" target="_blank">Open WhatsApp</a>
+                    </div>
+
+                    <div class="location-card">
+                        <h3 style="color: var(--primary-color); margin-bottom: var(--spacing-md);">⏰ Clinic Hours</h3>
+                        <div class="timing">
+                            <div class="timing-day">
+                                <span>Mon - Sat</span>
+                                <span><strong>10 AM - 2 PM<br>5 PM - 8 PM</strong></span>
+                            </div>
+                            <div class="timing-day">
+                                <span>Sunday</span>
+                                <span><strong>Closed</strong></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Map -->
+            <div style="margin-top: var(--spacing-2xl);">
+                <h3 style="color: var(--text-dark); margin-bottom: var(--spacing-lg); text-align: center;">Our Location</h3>
+                <div class="location-map" style="max-width: 100%; height: 500px;">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3509.482223532693!2d77.65622!3d28.98500!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390c62cc0ef01a2f%3A0x3a3e3a3e3a3e3a3e!2sMeerut%20City!5e0!3m2!1sen!2sin!4v1234567890" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Neuro Spine Rehabilitate Centre</h4>
+                <p>Expert physiotherapy and neuro-rehabilitation services in Meerut providing specialized care for spine disorders and neurological conditions.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="#home" onclick="showPage('home')">Home</a></li>
+                    <li><a href="#services" onclick="showPage('services')">Services</a></li>
+                    <li><a href="#about" onclick="showPage('about')">About Us</a></li>
+                    <li><a href="#contact" onclick="showPage('contact')">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact Info</h4>
+                <ul class="footer-links">
+                    <li><a href="tel:+919999999999">+91 9999 999 999</a></li>
+                    <li><a href="mailto:info@neurospinerehab.com">info@neurospinerehab.com</a></li>
+                    <li>Meerut City, Uttar Pradesh</li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Clinic Hours</h4>
+                <p>Monday - Saturday<br><strong>10 AM - 2 PM<br>5 PM - 8 PM</strong><br><br>Sunday: Closed</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Neuro Spine Rehabilitate Centre. All rights reserved. | Designed for excellence in healthcare</p>
+        </div>
+    </footer>
+
+    <script>
+        function showPage(pageId) {
+            // Hide all pages
+            const pages = document.querySelectorAll('.page');
+            pages.forEach(page => page.classList.remove('active'));
+            
+            // Show selected page
+            const selectedPage = document.getElementById(pageId);
+            if (selectedPage) {
+                selectedPage.classList.add('active');
+                window.scrollTo(0, 0);
+            }
+        }
+
+        function scrollTo(elementId) {
+            const element = document.getElementById(elementId);
+            if (element) {
+                element.scrollIntoView({ behavior: 'smooth' });
+            }
+        }
+
+        function submitForm(event) {
+            event.preventDefault();
+            
+            const name = document.getElementById('name').value;
+            const phone = document.getElementById('phone').value;
+            const message = document.getElementById('message').value;
+            
+            // Create WhatsApp message
+            const whatsappMessage = `Hello, I am ${name}. Phone: ${phone}. Message: ${message}`;
+            const whatsappUrl = `https://wa.me/919999999999?text=${encodeURIComponent(whatsappMessage)}`;
+            
+            // Open WhatsApp
+            window.open(whatsappUrl, '_blank');
+            
+            // Reset form
+            event.target.reset();
+            
+            alert('Your message will be sent via WhatsApp. Our team will contact you soon!');
+        }
+
+        // Smooth scroll for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                const href = this.getAttribute('href');
+                if (href === '#home' || href === '#services' || href === '#about' || href === '#contact') {
+                    e.preventDefault();
+                    const pageId = href.substring(1);
+                    showPage(pageId);
+                }
+            });
+        });
+    </script>
+</body>
+</html>
